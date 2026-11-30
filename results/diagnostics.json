@@ -1,0 +1,61 @@
+{
+  "device": "cuda",
+  "grad_coverage": {
+    "naive_tau_nonzero_frac": 0.2,
+    "soft_tau_nonzero_frac": 1.0,
+    "naive_gam_nonzero_frac": 0.3,
+    "soft_gam_nonzero_frac": 1.0
+  },
+  "stress_test_12L": [
+    {
+      "name": "Conc W + ReLU",
+      "sparsity_fp_pct": 50.05,
+      "sparsity_w4_pct": 52.94,
+      "w4a4_rel_error": 0.0307,
+      "iso_amp_fp": 1.031,
+      "iso_amp_w4": 1.745,
+      "spec_amp_fp": 1.088,
+      "spec_amp_w4": 1.821
+    },
+    {
+      "name": "Orth W + Post-WH ReLU",
+      "sparsity_fp_pct": 0.0,
+      "sparsity_w4_pct": 14.01,
+      "w4a4_rel_error": 0.0362,
+      "iso_amp_fp": 1.027,
+      "iso_amp_w4": 2.69,
+      "spec_amp_fp": 1.03,
+      "spec_amp_w4": 2.66
+    },
+    {
+      "name": "Conc W + Shifted ReLU",
+      "sparsity_fp_pct": 79.85,
+      "sparsity_w4_pct": 81.24,
+      "w4a4_rel_error": 0.0215,
+      "iso_amp_fp": 1.013,
+      "iso_amp_w4": 1.228,
+      "spec_amp_fp": 1.034,
+      "spec_amp_w4": 1.242
+    },
+    {
+      "name": "OrthoSparseQ (CReLU)",
+      "sparsity_fp_pct": 79.86,
+      "sparsity_w4_pct": 81.67,
+      "w4a4_rel_error": 0.0197,
+      "iso_amp_fp": 1.013,
+      "iso_amp_w4": 1.247,
+      "spec_amp_fp": 1.017,
+      "spec_amp_w4": 1.25
+    },
+    {
+      "name": "OrthoSparseQ (CST)",
+      "sparsity_fp_pct": 79.86,
+      "sparsity_w4_pct": 84.45,
+      "w4a4_rel_error": 0.0229,
+      "iso_amp_fp": 1.013,
+      "iso_amp_w4": 1.516,
+      "spec_amp_fp": 1.018,
+      "spec_amp_w4": 1.5
+    }
+  ]
+}
