@@ -1,0 +1,13 @@
+{
+  "id": "haruki23/orthosparseq-cifar-suite",
+  "title": "OrthoSparseQ CIFAR-10/100 Suite",
+  "code_file": "orthosparseq_kaggle.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": ["haruki23/orthosparseq-code"],
+  "competition_sources": [],
+  "kernel_sources": []
+}
